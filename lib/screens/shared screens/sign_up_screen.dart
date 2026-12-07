@@ -36,7 +36,7 @@ body: SingleChildScrollView(
     child: Text("BOOK RENTAL LIBRARY",style: TextStyle(color:Color(0xFFD3E1F3),fontSize:18)),
   ),
  
-  SizedBox(height: 80),
+  SizedBox(height: 20),
 
 
       Container(
