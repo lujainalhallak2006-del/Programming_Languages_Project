@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'sign_up_screen.dart';
 //import 'package:google_fonts/google_fonts.dart';
 
 class LoginScreen extends StatefulWidget{
+  const LoginScreen({super.key});
+
   @override
   State<LoginScreen> createState() => _LoginScreenState();
 }
@@ -81,19 +84,21 @@ body: SingleChildScrollView(
        ),),
        SizedBox(height: 7,),
       Center(
-        child: ElevatedButton(onPressed:(){}, child: SizedBox(
-          width: double.infinity,
-          height: 55,
-          child: Center(child: Text("Next →",style:TextStyle(color: Color(0xFFFFFFFF),fontWeight: FontWeight.bold) ,))),
+        child: ElevatedButton(onPressed:(){},
         style:ElevatedButton.styleFrom(
           shape: const RoundedRectangleBorder(borderRadius:BorderRadius.all(Radius.circular(10))
   ) ,
-          backgroundColor: Color(0xFF1F3A5F)),),
+          backgroundColor: Color(0xFF1F3A5F)), child: SizedBox(
+          width: double.infinity,
+          height: 55,
+          child: Center(child: Text("Next →",style:TextStyle(color: Color(0xFFFFFFFF),fontWeight: FontWeight.bold) ,))),),
       ),
       SizedBox(height: 3,),
       Row(mainAxisAlignment: MainAxisAlignment.center,
       children: [Text("Don't have an account?"),
-      TextButton(onPressed: (){}, child: Text("Sign up",style: TextStyle(color: Color(0xFF1F3A5F),fontWeight: FontWeight.bold),))
+      TextButton(onPressed: (){
+        Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=>SignUpScreen()));
+      }, child: Text("Sign up",style: TextStyle(color: Color(0xFF1F3A5F),fontWeight: FontWeight.bold),))
       ],)
     ],
   

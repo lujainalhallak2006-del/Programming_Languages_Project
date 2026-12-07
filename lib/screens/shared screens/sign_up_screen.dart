@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:project1/Screens/login_screen.dart';
+import 'login_screen.dart';
 class SignUpScreen extends StatefulWidget{
   @override
   State<SignUpScreen> createState() => _SignUpScreenState();
